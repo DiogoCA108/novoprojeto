@@ -1,0 +1,3 @@
+module.exports=[64967,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(96933);a.n(d("[project]/gentle-remembrance-hub-main/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},26170,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(96933);a.n(d("[project]/gentle-remembrance-hub-main/node_modules/next/dist/client/components/builtin/global-error.js"))},20097,a=>{"use strict";a.i(64967);var b=a.i(26170);a.n(b)}];
+
+//# sourceMappingURL=f1b6d_next_dist_client_components_builtin_global-error_792d98e3.js.map
